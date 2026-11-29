@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Saturday, November 28, 2026]
+## Tip of the day [Sunday, November 29, 2026]
 
-### Turn incidents into shared improvements
+### Design for horizontal elasticity, not manual resizing
 
-Make post-incident analysis a standard part of your operations, and treat near-misses the same way you treat outages. Capture the incident timeline, logs, communications, contributing factors, and the actions taken so you can see what actually happened, not just what was suspected. Focus on root cause and prevention rather than blame, and look for process gaps, missing guardrails, or tests that failed to catch the issue. After each review, convert the findings into concrete follow-up work such as runbook updates, new alerts, automation, or pre-deployment checks. Share the lessons learned across teams so the same failure mode is less likely to repeat elsewhere. Over time, these reviews become a feedback loop that steadily improves operational resilience.
+Treat horizontally scalable components as replicas that can be added or removed behind a load balancer, rather than as fixed capacity that you resize by hand. Make sure the component is actually suitable for automatic scaling: identical EC2 instances, ECS tasks, EKS pods, and similar replicated resources are the best candidates. For container workloads, plan for both service-level scaling and cluster-level scaling so the platform can add capacity when replicas increase. Use target-tracking, predictive, or scheduled scaling to match demand patterns, and test that the workload behaves correctly during both scale-out and scale-in events. Avoid keeping extra capacity after a spike; let the autoscaling system return resources to normal when load drops.
 
-**Why it matters:** Learning from failures is how you reduce repeat incidents and improve response quality. A blameless, structured review process helps teams identify systemic fixes, not just human error, and turns operational pain into lasting reliability gains.
+**Why it matters:** Horizontal scaling helps you match supply to demand without overprovisioning, which improves cost efficiency and resilience. It also reduces operational burden by replacing manual scaling with repeatable automation that can respond quickly to real traffic changes.
 
 <!-- TIP_OF_THE_DAY_END -->
 
