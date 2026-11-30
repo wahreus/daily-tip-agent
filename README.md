@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Sunday, November 29, 2026]
+## Tip of the day [Mon, November 30, 2026]
 
-### Design for horizontal elasticity, not manual resizing
+### Prefer short-lived role sessions over static keys
 
-Treat horizontally scalable components as replicas that can be added or removed behind a load balancer, rather than as fixed capacity that you resize by hand. Make sure the component is actually suitable for automatic scaling: identical EC2 instances, ECS tasks, EKS pods, and similar replicated resources are the best candidates. For container workloads, plan for both service-level scaling and cluster-level scaling so the platform can add capacity when replicas increase. Use target-tracking, predictive, or scheduled scaling to match demand patterns, and test that the workload behaves correctly during both scale-out and scale-in events. Avoid keeping extra capacity after a spike; let the autoscaling system return resources to normal when load drops.
+Use temporary security credentials for AWS API and CLI access whenever possible, especially for workloads and automation. Replace hard-coded access keys with IAM roles, federation, or role assumption so credentials expire automatically after a short session. For systems running outside AWS, use AWS IAM Roles Anywhere or a controlled token vending approach instead of distributing long-term secrets broadly. If you must keep a long-term credential for a specific integration, restrict it to the minimum required action, such as `AssumeRole` for one role, and tightly scope the trust policy. Pair this with monitoring for unusual use and periodic rotation of any remaining long-term credentials.
 
-**Why it matters:** Horizontal scaling helps you match supply to demand without overprovisioning, which improves cost efficiency and resilience. It also reduces operational burden by replacing manual scaling with repeatable automation that can respond quickly to real traffic changes.
+**Why it matters:** Short-lived credentials reduce the blast radius if a secret is exposed, because the token becomes useless quickly. They also reduce operational overhead by removing many manual rotation and storage tasks, while making it easier to enforce least privilege and detect misuse.
 
 <!-- TIP_OF_THE_DAY_END -->
 
