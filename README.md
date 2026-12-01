@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Mon, November 30, 2026]
+## Tip of the day [Tue, December 1, 2026]
 
-### Prefer short-lived role sessions over static keys
+### Centralize security logs into a dedicated archive
 
-Use temporary security credentials for AWS API and CLI access whenever possible, especially for workloads and automation. Replace hard-coded access keys with IAM roles, federation, or role assumption so credentials expire automatically after a short session. For systems running outside AWS, use AWS IAM Roles Anywhere or a controlled token vending approach instead of distributing long-term secrets broadly. If you must keep a long-term credential for a specific integration, restrict it to the minimum required action, such as `AssumeRole` for one role, and tightly scope the trust policy. Pair this with monitoring for unusual use and periodic rotation of any remaining long-term credentials.
+Route security-relevant logs from distributed workloads into standardized locations in a separate log archive account. Include sources such as CloudTrail, WAF, Elastic Load Balancing, and Route 53 so your security team can query one place instead of stitching together data from many accounts. Use cross-account permissions to keep the archive accessible for detection and investigation, while reducing the risk of log tampering in compromised workloads. Add lifecycle policies so old logs are archived or expired automatically, which helps control storage cost without sacrificing retention needs. If possible, integrate the archive with SIEM or other analysis tooling so correlation, visualization, and alerting can happen from the same trusted log store.
 
-**Why it matters:** Short-lived credentials reduce the blast radius if a secret is exposed, because the token becomes useless quickly. They also reduce operational overhead by removing many manual rotation and storage tasks, while making it easier to enforce least privilege and detect misuse.
+**Why it matters:** Centralized logging improves incident response because investigators can reconstruct activity faster and with less manual effort. It also strengthens security controls by separating evidence from the systems being monitored, making tampering harder and compliance reporting easier.
 
 <!-- TIP_OF_THE_DAY_END -->
 
