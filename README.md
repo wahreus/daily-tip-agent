@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Tue, December 1, 2026]
+## Tip of the day [Wednesday, December 2, 2026]
 
-### Centralize security logs into a dedicated archive
+### Design for the workload, not a default pattern
 
-Route security-relevant logs from distributed workloads into standardized locations in a separate log archive account. Include sources such as CloudTrail, WAF, Elastic Load Balancing, and Route 53 so your security team can query one place instead of stitching together data from many accounts. Use cross-account permissions to keep the archive accessible for detection and investigation, while reducing the risk of log tampering in compromised workloads. Add lifecycle policies so old logs are archived or expired automatically, which helps control storage cost without sacrificing retention needs. If possible, integrate the archive with SIEM or other analysis tooling so correlation, visualization, and alerting can happen from the same trusted log store.
+When selecting an architecture, start with the workload’s functional requirements and then compare candidate designs against the AWS Well-Architected pillars. The best fit is often a mix of approaches, not a single standard pattern, because different features can improve performance, cost, reliability, or operations in different ways. Use data from your current or proposed design to evaluate resource choices, and revisit those choices regularly as cloud services evolve. Be prepared to make deliberate trade-offs, such as using caching or relaxing consistency, when they clearly improve the outcome for the workload. If you need deeper guidance, involve architecture experts or AWS resources early rather than locking in a design too soon.
 
-**Why it matters:** Centralized logging improves incident response because investigators can reconstruct activity faster and with less manual effort. It also strengthens security controls by separating evidence from the systems being monitored, making tampering harder and compliance reporting easier.
+**Why it matters:** Architecture selection shapes long-term agility, risk, and cost. A workload-first approach helps you avoid overengineering while still meeting security, reliability, and performance goals.
 
 <!-- TIP_OF_THE_DAY_END -->
 
