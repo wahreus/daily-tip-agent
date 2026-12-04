@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Wednesday, December 2, 2026]
+## Tip of the day [Friday, December 4, 2026]
 
-### Design for the workload, not a default pattern
+### Replace low-utilization components with managed services
 
-When selecting an architecture, start with the workload’s functional requirements and then compare candidate designs against the AWS Well-Architected pillars. The best fit is often a mix of approaches, not a single standard pattern, because different features can improve performance, cost, reliability, or operations in different ways. Use data from your current or proposed design to evaluate resource choices, and revisit those choices regularly as cloud services evolve. Be prepared to make deliberate trade-offs, such as using caching or relaxing consistency, when they clearly improve the outcome for the workload. If you need deeper guidance, involve architecture experts or AWS resources early rather than locking in a design too soon.
+Review your workload for components that are doing too much administrative work relative to the value they deliver, especially databases, analytics platforms, and caches. Replacing self-managed infrastructure with AWS managed services such as Amazon RDS, Amazon Redshift, Amazon ElastiCache, Amazon Athena, or Amazon EMR can improve utilization because AWS operates these services at cloud scale. That typically reduces the operational burden on your team, including patching, upgrades, and day-to-day maintenance. It can also help you avoid running underutilized EC2 instances just to support supporting services. After identifying candidates, measure whether the managed option lets you right-size capacity more easily and remove excess hardware footprint. This is a practical sustainability win because higher utilization generally means less wasted infrastructure.
 
-**Why it matters:** Architecture selection shapes long-term agility, risk, and cost. A workload-first approach helps you avoid overengineering while still meeting security, reliability, and performance goals.
+**Why it matters:** Managed services can lower the energy and resource cost per transaction by improving utilization and reducing excess capacity. They also free your team to focus on optimization and innovation instead of maintenance, which often leads to further sustainability improvements over time.
 
 <!-- TIP_OF_THE_DAY_END -->
 
