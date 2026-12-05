@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Friday, December 4, 2026]
+## Tip of the day [Saturday, December 5, 2026]
 
-### Replace low-utilization components with managed services
+### Treat backups as a protected recovery system
 
-Review your workload for components that are doing too much administrative work relative to the value they deliver, especially databases, analytics platforms, and caches. Replacing self-managed infrastructure with AWS managed services such as Amazon RDS, Amazon Redshift, Amazon ElastiCache, Amazon Athena, or Amazon EMR can improve utilization because AWS operates these services at cloud scale. That typically reduces the operational burden on your team, including patching, upgrades, and day-to-day maintenance. It can also help you avoid running underutilized EC2 instances just to support supporting services. After identifying candidates, measure whether the managed option lets you right-size capacity more easily and remove excess hardware footprint. This is a practical sustainability win because higher utilization generally means less wasted infrastructure.
+Encrypt backups by default and make sure access to backup data is more restrictive than access to the source workload. For critical systems, place backups in a logically separate or air-gapped vault so a compromise of production does not automatically expose recovery data. Add immutability controls, such as Vault Lock where appropriate, to reduce the risk of deletion or tampering. Regularly run restore tests to verify that backups are both intact and actually recoverable after an incident. If the workload is especially sensitive, use multi-party approval for recovery operations so no single actor can restore data without oversight.
 
-**Why it matters:** Managed services can lower the energy and resource cost per transaction by improving utilization and reducing excess capacity. They also free your team to focus on optimization and innovation instead of maintenance, which often leads to further sustainability improvements over time.
+**Why it matters:** Backups only help if they survive the same failure, attack, or misconfiguration that hit production. Strong separation, encryption, immutability, and validation improve confidentiality and make recovery more reliable when you need it most.
 
 <!-- TIP_OF_THE_DAY_END -->
 
