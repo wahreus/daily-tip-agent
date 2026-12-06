@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Saturday, December 5, 2026]
+## Tip of the day [Sunday, December 6, 2026]
 
-### Treat backups as a protected recovery system
+### Ship in small, reversible steps
 
-Encrypt backups by default and make sure access to backup data is more restrictive than access to the source workload. For critical systems, place backups in a logically separate or air-gapped vault so a compromise of production does not automatically expose recovery data. Add immutability controls, such as Vault Lock where appropriate, to reduce the risk of deletion or tampering. Regularly run restore tests to verify that backups are both intact and actually recoverable after an incident. If the workload is especially sensitive, use multi-party approval for recovery operations so no single actor can restore data without oversight.
+Prefer incremental deployments that keep the blast radius small and make rollback easy. Use techniques like feature flags, canary releases, rolling updates, traffic splitting, or blue/green deployments so a bad change affects only a small slice of users first. Pair each rollout with monitoring and clear rollback criteria, and automate the revert path so you are not relying on manual intervention during an incident. This approach lets you validate outcomes in production without committing the whole fleet to one change. It also makes it practical to release more often because each step is safer and easier to reason about.
 
-**Why it matters:** Backups only help if they survive the same failure, attack, or misconfiguration that hit production. Strong separation, encryption, immutability, and validation improve confidentiality and make recovery more reliable when you need it most.
+**Why it matters:** Small reversible changes reduce the customer impact of defects and failures. They also shorten recovery time because you can back out a bad release quickly instead of coordinating an all-at-once emergency fix.
 
 <!-- TIP_OF_THE_DAY_END -->
 
