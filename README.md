@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Tuesday, December 8, 2026]
+## Tip of the day [Wednesday, December 9, 2026]
 
-### Treat operations procedures like versioned code
+### Schedule and retire what sits idle
 
-Define your routine operational tasks, alarms, and deployment steps as code so they can be reviewed, tested, and reused across environments. Keep runbooks for predictable activities and playbooks for incident response, and update them alongside the systems they operate. Use automated delivery pipelines and templated environments to reduce manual intervention and make changes repeatable. Before promoting a change, validate it in test or sandbox environments and include a rollback path so you can reverse it safely. This approach helps you manage workload, infrastructure, policy, and operations with the same discipline you apply to application code.
+Reduce idle spend by combining right-sizing reviews with automatic shutdown and cleanup. For stable workloads, review rightsizing tools like AWS Compute Optimizer on a regular cadence to spot idle or underutilized instances and storage. For ephemeral workloads, use utilization metrics to find resources that are no longer needed, then remove them instead of letting them linger. Automate decommissioning with Auto Scaling or custom cleanup so excess capacity is terminated as demand drops. If parts of your environment follow predictable hours, use scheduled start/stop patterns for EC2 and RDS so you only pay for what you actually use. Also remember to clean up related assets such as unused images and volumes, not just the compute layer.
 
-**Why it matters:** Operations as code improves consistency, auditability, and team reuse while reducing human error from manual changes. It also makes it easier to experiment safely, recover from failures, and meet governance and compliance requirements.
+**Why it matters:** Idle resources quietly drive up cloud spend and increase operational clutter. Automating detection, shutdown, and cleanup keeps your environment lean while preserving the capacity you need when demand returns.
 
 <!-- TIP_OF_THE_DAY_END -->
 
