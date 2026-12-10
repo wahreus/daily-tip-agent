@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Wednesday, December 9, 2026]
+## Tip of the day [Thursday, December 10, 2026]
 
-### Schedule and retire what sits idle
+### Measure what the user feels, not just what the host does
 
-Reduce idle spend by combining right-sizing reviews with automatic shutdown and cleanup. For stable workloads, review rightsizing tools like AWS Compute Optimizer on a regular cadence to spot idle or underutilized instances and storage. For ephemeral workloads, use utilization metrics to find resources that are no longer needed, then remove them instead of letting them linger. Automate decommissioning with Auto Scaling or custom cleanup so excess capacity is terminated as demand drops. If parts of your environment follow predictable hours, use scheduled start/stop patterns for EC2 and RDS so you only pay for what you actually use. Also remember to clean up related assets such as unused images and volumes, not just the compute layer.
+Treat performance monitoring as a mix of infrastructure metrics and outcome metrics. Start with the platform signals that reveal bottlenecks, such as CPU, memory, disk I/O, and network traffic, but pair them with business or derived metrics like requests completed, orders processed, or latency at the API boundary. Use a centralized dashboard, such as CloudWatch, so you can compare trends across layers and spot whether a technical spike is actually affecting customer experience. Set alarms on the metrics that matter most, especially where thresholds indicate degradation or unusual behavior. If static thresholds are hard to define, consider anomaly detection to identify abnormal patterns and seasonal shifts. Review these metrics regularly and use retention policies so you can tune the workload without creating unnecessary monitoring cost.
 
-**Why it matters:** Idle resources quietly drive up cloud spend and increase operational clutter. Automating detection, shutdown, and cleanup keeps your environment lean while preserving the capacity you need when demand returns.
+**Why it matters:** Technical metrics alone can hide customer impact, while outcome-focused metrics surface issues earlier and support better prioritization. A balanced metric set helps you detect bottlenecks faster, respond before users are affected, and make performance tuning decisions based on real workload behavior.
 
 <!-- TIP_OF_THE_DAY_END -->
 
