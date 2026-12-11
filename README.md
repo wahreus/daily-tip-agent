@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Thursday, December 10, 2026]
+## Tip of the day [Friday, December 11, 2026]
 
-### Measure what the user feels, not just what the host does
+### Optimize delivery at the edge
 
-Treat performance monitoring as a mix of infrastructure metrics and outcome metrics. Start with the platform signals that reveal bottlenecks, such as CPU, memory, disk I/O, and network traffic, but pair them with business or derived metrics like requests completed, orders processed, or latency at the API boundary. Use a centralized dashboard, such as CloudWatch, so you can compare trends across layers and spot whether a technical spike is actually affecting customer experience. Set alarms on the metrics that matter most, especially where thresholds indicate degradation or unusual behavior. If static thresholds are hard to define, consider anomaly detection to identify abnormal patterns and seasonal shifts. Review these metrics regularly and use retention policies so you can tune the workload without creating unnecessary monitoring cost.
+Use Amazon CloudFront as your first line for content delivery so more requests are served from edge caches instead of your origin. Focus on improving cache hit ratio by choosing cache behaviors and TTLs that match how your content changes, and use Origin Shield when you need an extra caching layer to reduce origin load. For dynamic or personalized responses, consider Lambda@Edge to customize content closer to users without sending every request back to the origin. If you operate globally, combine CloudFront with routing choices that keep users close to the best path and reduce latency. Review traffic patterns regularly so you can tune caching, invalidation, and failover settings as your usage changes.
 
-**Why it matters:** Technical metrics alone can hide customer impact, while outcome-focused metrics surface issues earlier and support better prioritization. A balanced metric set helps you detect bottlenecks faster, respond before users are affected, and make performance tuning decisions based on real workload behavior.
+**Why it matters:** Better edge delivery lowers latency for users and reduces the amount of traffic your origin must handle. That usually improves availability, cuts infrastructure strain, and makes performance more consistent across regions.
 
 <!-- TIP_OF_THE_DAY_END -->
 
