@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Friday, December 11, 2026]
+## Tip of the day [Saturday, December 12, 2026]
 
-### Optimize delivery at the edge
+### Right-size from real usage, then automate the feedback loop
 
-Use Amazon CloudFront as your first line for content delivery so more requests are served from edge caches instead of your origin. Focus on improving cache hit ratio by choosing cache behaviors and TTLs that match how your content changes, and use Origin Shield when you need an extra caching layer to reduce origin load. For dynamic or personalized responses, consider Lambda@Edge to customize content closer to users without sending every request back to the origin. If you operate globally, combine CloudFront with routing choices that keep users close to the best path and reduce latency. Review traffic patterns regularly so you can tune caching, invalidation, and failover settings as your usage changes.
+Review CPU and memory utilization before you resize anything, and focus on resources that are consistently underutilized over a meaningful window such as several weeks. Use tools like AWS Compute Optimizer and Cost Explorer recommendations to identify idle or oversized instances instead of choosing the largest instance by default. For workloads with predictable patterns, pair the analysis with automatic scaling so capacity tracks demand rather than sitting wastefully unused. If the workload supports it, consider changing instance size or type with minimal operational effort, including stop/start workflows when appropriate. Re-evaluate these decisions regularly, because workload behavior and AWS instance options both change over time.
 
-**Why it matters:** Better edge delivery lowers latency for users and reduces the amount of traffic your origin must handle. That usually improves availability, cuts infrastructure strain, and makes performance more consistent across regions.
+**Why it matters:** Right-sizing helps you avoid paying for capacity you do not need while also reducing the risk of degraded performance from over- or under-provisioned resources. A regular review cycle plus automation makes those savings sustainable instead of a one-time optimization.
 
 <!-- TIP_OF_THE_DAY_END -->
 
