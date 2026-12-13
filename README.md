@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Saturday, December 12, 2026]
+## Tip of the day [Sunday, December 13, 2026]
 
-### Right-size from real usage, then automate the feedback loop
+### Segment and inspect your network layers
 
-Review CPU and memory utilization before you resize anything, and focus on resources that are consistently underutilized over a meaningful window such as several weeks. Use tools like AWS Compute Optimizer and Cost Explorer recommendations to identify idle or oversized instances instead of choosing the largest instance by default. For workloads with predictable patterns, pair the analysis with automatic scaling so capacity tracks demand rather than sitting wastefully unused. If the workload supports it, consider changing instance size or type with minimal operational effort, including stop/start workflows when appropriate. Re-evaluate these decisions regularly, because workload behavior and AWS instance options both change over time.
+Design your workload network as separate layers based on data sensitivity and access needs, rather than treating it as one flat network. Keep internet-facing components, internal application services, and data stores in distinct segments so each tier has only the access it truly requires. Add inspection points between those layers so traffic can be analyzed against expected patterns, not just ports and protocols. Use explicit allow/deny rules and tighten controls as traffic moves closer to sensitive systems. Automate these network protections so segmentation, inspection, and policy updates stay consistent as your environment changes.
 
-**Why it matters:** Right-sizing helps you avoid paying for capacity you do not need while also reducing the risk of degraded performance from over- or under-provisioned resources. A regular review cycle plus automation makes those savings sustainable instead of a one-time optimization.
+**Why it matters:** A layered design reduces the blast radius of an attack and makes it harder for both external and internal threats to move laterally. Inspection and automation also improve detection and response, while lowering the chance that stale rules or ad hoc changes weaken your defenses.
 
 <!-- TIP_OF_THE_DAY_END -->
 
