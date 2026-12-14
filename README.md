@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Sunday, December 13, 2026]
+## Tip of the day [Monday, December 14, 2026]
 
-### Segment and inspect your network layers
+### Make performance reviews a recurring, cross-team habit
 
-Design your workload network as separate layers based on data sensitivity and access needs, rather than treating it as one flat network. Keep internet-facing components, internal application services, and data stores in distinct segments so each tier has only the access it truly requires. Add inspection points between those layers so traffic can be analyzed against expected patterns, not just ports and protocols. Use explicit allow/deny rules and tighten controls as traffic moves closer to sensitive systems. Automate these network protections so segmentation, inspection, and policy updates stay consistent as your environment changes.
+Set a regular cadence to review workload and operational metrics, not just after incidents. Use those reviews to spot trends, validate whether changes improved performance, and identify optimization work that should be added to the backlog. Bring in participants from different teams so you get a fuller view of business impact, operational constraints, and likely follow-up actions. Tie the review frequency to factors like workload criticality, cost, complexity, and how often the system changes. Document what you find, the root causes, and the corrective actions so each review improves the next one. Treat the review itself as an evolving process, not a one-time meeting.
 
-**Why it matters:** A layered design reduces the blast radius of an attack and makes it harder for both external and internal threats to move laterally. Inspection and automation also improve detection and response, while lowering the chance that stale rules or ad hoc changes weaken your defenses.
+**Why it matters:** Regular performance reviews help you catch inefficiencies and anomalies before they become outages or expensive surprises. They also create a disciplined feedback loop that turns operational data into measurable improvements, better prioritization, and stronger reliability.
 
 <!-- TIP_OF_THE_DAY_END -->
 
