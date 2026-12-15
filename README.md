@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Monday, December 14, 2026]
+## Tip of the day [Tuesday, December 15, 2026]
 
-### Make performance reviews a recurring, cross-team habit
+### Make decommissioning a routine, not an exception
 
-Set a regular cadence to review workload and operational metrics, not just after incidents. Use those reviews to spot trends, validate whether changes improved performance, and identify optimization work that should be added to the backlog. Bring in participants from different teams so you get a fuller view of business impact, operational constraints, and likely follow-up actions. Tie the review frequency to factors like workload criticality, cost, complexity, and how often the system changes. Document what you find, the root causes, and the corrective actions so each review improves the next one. Treat the review itself as an evolving process, not a one-time meeting.
+Set up a standard process to regularly find and remove unused resources such as idle volumes, snapshots, Elastic IPs, AMIs, and abandoned environments. Use periodic audits for steady workloads, and for changing or short-lived workloads, tie cleanup checks to lifecycle events like end-of-life, replacement, or stack teardown. Before deleting anything, verify the resource is not still in use by another team or workload, and make tagging part of the process so ownership is clear. Automating discovery and cleanup with tools like AWS Config, Systems Manager, or Trusted Advisor checks helps you stay consistent and avoid manual drift. The goal is to make decommissioning an expected operational step, not a one-off cleanup project.
 
-**Why it matters:** Regular performance reviews help you catch inefficiencies and anomalies before they become outages or expensive surprises. They also create a disciplined feedback loop that turns operational data into measurable improvements, better prioritization, and stronger reliability.
+**Why it matters:** Unused resources quietly add cost, create operational clutter, and can increase risk if they are left unmanaged. A repeatable cleanup process improves cost efficiency and keeps your environment easier to understand, govern, and secure.
 
 <!-- TIP_OF_THE_DAY_END -->
 
