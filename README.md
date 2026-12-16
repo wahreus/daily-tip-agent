@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Tuesday, December 15, 2026]
+## Tip of the day [Wednesday, December 16, 2026]
 
-### Make decommissioning a routine, not an exception
+### Turn metrics reviews into a continuous improvement loop
 
-Set up a standard process to regularly find and remove unused resources such as idle volumes, snapshots, Elastic IPs, AMIs, and abandoned environments. Use periodic audits for steady workloads, and for changing or short-lived workloads, tie cleanup checks to lifecycle events like end-of-life, replacement, or stack teardown. Before deleting anything, verify the resource is not still in use by another team or workload, and make tagging part of the process so ownership is clear. Automating discovery and cleanup with tools like AWS Config, Systems Manager, or Trusted Advisor checks helps you stay consistent and avoid manual drift. The goal is to make decommissioning an expected operational step, not a one-off cleanup project.
+Schedule regular retrospective reviews of your operations metrics with people from engineering, operations, and the business. Focus on anomalies, customer-impacting trends, and whether your dashboards are actually aligned to business outcomes. Use those reviews to identify small, concrete improvements you can ship in the next cycle, not just to discuss what happened. Capture lessons learned from incidents and operational events, then feed them back into runbooks, automation, and alert thresholds. Make sure you look across development, test, and production so improvements are not limited to one environment.
 
-**Why it matters:** Unused resources quietly add cost, create operational clutter, and can increase risk if they are left unmanaged. A repeatable cleanup process improves cost efficiency and keeps your environment easier to understand, govern, and secure.
+**Why it matters:** Continuous operational improvement works best when it is driven by data and shared across teams. Regular reviews help you spot recurring issues earlier, validate whether changes are helping, and reduce the chance of repeat incidents.
 
 <!-- TIP_OF_THE_DAY_END -->
 
