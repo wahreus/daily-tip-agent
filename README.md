@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Wednesday, December 16, 2026]
+## Tip of the day [Thursday, December 17, 2026]
 
-### Turn metrics reviews into a continuous improvement loop
+### Use separate AWS accounts as your primary isolation boundary
 
-Schedule regular retrospective reviews of your operations metrics with people from engineering, operations, and the business. Focus on anomalies, customer-impacting trends, and whether your dashboards are actually aligned to business outcomes. Use those reviews to identify small, concrete improvements you can ship in the next cycle, not just to discuss what happened. Capture lessons learned from incidents and operational events, then feed them back into runbooks, automation, and alert thresholds. Make sure you look across development, test, and production so improvements are not limited to one environment.
+Design your AWS environment so production, non-production, shared services, and high-risk workloads live in different member accounts under AWS Organizations. Keep the management account free of workload resources, and use it only for organization-level administration. Group accounts into organizational units so you can apply consistent guardrails and inherited controls at the OU level. This structure reduces blast radius, improves access control, and makes billing and service limits easier to manage. It also helps you avoid mixing workloads with different sensitivity levels in the same account. If a workload grows or needs stricter isolation, move it into its own account rather than trying to manage separation only with tags or permissions.
 
-**Why it matters:** Continuous operational improvement works best when it is driven by data and shared across teams. Regular reviews help you spot recurring issues earlier, validate whether changes are helping, and reduce the chance of repeat incidents.
+**Why it matters:** Account-level separation is one of the strongest boundaries AWS gives you for security, billing, and operations. It lowers the impact of accidental access or misconfiguration and makes centralized governance much easier to enforce.
 
 <!-- TIP_OF_THE_DAY_END -->
 
