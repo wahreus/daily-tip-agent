@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Friday, December 18, 2026]
+## Tip of the day [Saturday, December 19, 2026]
 
-### Cache the right data, then measure the hit rate
+### Automate the shutdown of idle capacity
 
-Use caching only for data and access patterns that benefit from fast reuse, such as frequently read data or expensive-to-scale backend lookups. Set a clear invalidation policy, like a TTL, so cached values stay fresh enough for your workload while still reducing pressure on the datastore. Avoid treating cache contents as durable source-of-truth data, especially for records that change frequently. Monitor cache hit rate and aim for 80% or higher; if you are below that, your cache may be too small or simply a poor fit for the workload. If the cache is serving as a shared layer, prefer a remote cache to avoid duplicate local copies and inconsistent responses across clients.
+Use autoscaling and scheduled start/stop policies to remove capacity when demand drops instead of leaving resources running idle. For workloads with predictable usage windows, stop and start EC2 or RDS instances on a schedule so you only pay for what you need during active hours. For variable demand, use Amazon EC2 Auto Scaling or Application Auto Scaling to decommission excess capacity automatically when utilization falls. If you have resources that are no longer needed or consistently underused, build a decommissioning workflow so they can be terminated safely and repeatably. Always validate any termination or scheduling automation in a non-production environment before rolling it out broadly.
 
-**Why it matters:** Good caching improves latency, throughput, and user experience while lowering backend load and cost. Clear expiration rules and hit-rate monitoring help prevent stale-data bugs and reveal whether the cache is actually paying off.
+**Why it matters:** Idle resources quietly drain budget and often hide in plain sight across accounts and Regions. Automating removal or suspension of unused capacity improves cost efficiency while reducing the operational burden of manual cleanup.
 
 <!-- TIP_OF_THE_DAY_END -->
 
