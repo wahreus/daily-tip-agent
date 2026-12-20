@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Saturday, December 19, 2026]
+## Tip of the day [Sunday, December 20, 2026]
 
-### Automate the shutdown of idle capacity
+### Make changes small, automated, and reversible
 
-Use autoscaling and scheduled start/stop policies to remove capacity when demand drops instead of leaving resources running idle. For workloads with predictable usage windows, stop and start EC2 or RDS instances on a schedule so you only pay for what you need during active hours. For variable demand, use Amazon EC2 Auto Scaling or Application Auto Scaling to decommission excess capacity automatically when utilization falls. If you have resources that are no longer needed or consistently underused, build a decommissioning workflow so they can be terminated safely and repeatably. Always validate any termination or scheduling automation in a non-production environment before rolling it out broadly.
+Treat production change management as a reliability practice, not just a release step. Prefer frequent, small changes over large quarterly batches so you can spot issues faster and reduce the blast radius. Automate deployments and patching so the same controlled steps are used every time, and use the same procedures in pre-production to catch problems before they reach users. Keep a documented rollback or fix-forward plan that is reviewed and tested before go-live, because reversibility is what makes change safer. Add monitoring and drift detection so you can quickly tell whether a change had the intended effect or introduced unintended state.
 
-**Why it matters:** Idle resources quietly drain budget and often hide in plain sight across accounts and Regions. Automating removal or suspension of unused capacity improves cost efficiency while reducing the operational burden of manual cleanup.
+**Why it matters:** Small, automated, reversible changes lower deployment risk and make recovery faster when something goes wrong. They also improve auditability and confidence, since your team can verify what changed, detect drift, and respond consistently instead of relying on manual intervention.
 
 <!-- TIP_OF_THE_DAY_END -->
 
