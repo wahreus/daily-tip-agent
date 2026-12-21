@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Sunday, December 20, 2026]
+## Tip of the day [Monday, December 21, 2026]
 
-### Make changes small, automated, and reversible
+### Make cost ownership visible with tags, budgets, and regular reviews
 
-Treat production change management as a reliability practice, not just a release step. Prefer frequent, small changes over large quarterly batches so you can spot issues faster and reduce the blast radius. Automate deployments and patching so the same controlled steps are used every time, and use the same procedures in pre-production to catch problems before they reach users. Keep a documented rollback or fix-forward plan that is reviewed and tested before go-live, because reversibility is what makes change safer. Add monitoring and drift detection so you can quickly tell whether a change had the intended effect or introduced unintended state.
+For cloud financial management, assign cost attribution tags to every meaningful workload, project, or business unit so spend can be tracked back to the right owner. Use those tags to create both account-level and workload-level budgets, giving teams an early warning when actual spend drifts from plan. Then review cost reports on a regular cadence with engineering, finance, and business stakeholders to compare spend against outcomes and spot negative trends. Include shared infrastructure costs in the review so teams understand the real cost of delivering the workload. Pair these reviews with AWS Cost Explorer findings such as rightsizing recommendations and purchasing options for steady-state usage.
 
-**Why it matters:** Small, automated, reversible changes lower deployment risk and make recovery faster when something goes wrong. They also improve auditability and confidence, since your team can verify what changed, detect drift, and respond consistently instead of relying on manual intervention.
+**Why it matters:** Clear cost ownership improves accountability and makes it easier to control waste before it grows. Regular budget and usage reviews help teams make better tradeoffs, reduce idle or underutilized resources, and align cloud spending with business value.
 
 <!-- TIP_OF_THE_DAY_END -->
 
