@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Monday, December 21, 2026]
+## Tip of the day [Tuesday, December 22, 2026]
 
-### Make cost ownership visible with tags, budgets, and regular reviews
+### Build a closed-loop improvement cadence
 
-For cloud financial management, assign cost attribution tags to every meaningful workload, project, or business unit so spend can be tracked back to the right owner. Use those tags to create both account-level and workload-level budgets, giving teams an early warning when actual spend drifts from plan. Then review cost reports on a regular cadence with engineering, finance, and business stakeholders to compare spend against outcomes and spot negative trends. Include shared infrastructure costs in the review so teams understand the real cost of delivering the workload. Pair these reviews with AWS Cost Explorer findings such as rightsizing recommendations and purchasing options for steady-state usage.
+Treat continuous operational improvement as a repeatable loop: gather feedback from incidents, metrics, and routine operations; review it with both engineering and business stakeholders; then turn the highest-value findings into tracked actions. Use dashboards and retrospectives to separate immediate signals from longer-term trends, so you can spot recurring issues instead of reacting to each event in isolation. Document lessons learned in runbooks or playbooks, and update scripted responses when the same class of issue keeps appearing. Make a habit of dedicating small, regular cycles to improvement work rather than waiting for a major outage or annual review. That steady cadence helps you validate whether changes actually reduced risk or operational toil.
 
-**Why it matters:** Clear cost ownership improves accountability and makes it easier to control waste before it grows. Regular budget and usage reviews help teams make better tradeoffs, reduce idle or underutilized resources, and align cloud spending with business value.
+**Why it matters:** Continuous improvement works best when it is built into everyday operations, not treated as a side project. A closed loop helps teams learn from real events, prioritize the right fixes, and prevent repeat incidents.
 
 <!-- TIP_OF_THE_DAY_END -->
 
