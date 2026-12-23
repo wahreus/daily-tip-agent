@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Tuesday, December 22, 2026]
+## Tip of the day [Wednesday, December 23, 2026]
 
-### Build a closed-loop improvement cadence
+### Make ORRs a repeatable gate, not a one-time checklist
 
-Treat continuous operational improvement as a repeatable loop: gather feedback from incidents, metrics, and routine operations; review it with both engineering and business stakeholders; then turn the highest-value findings into tracked actions. Use dashboards and retrospectives to separate immediate signals from longer-term trends, so you can spot recurring issues instead of reacting to each event in isolation. Document lessons learned in runbooks or playbooks, and update scripted responses when the same class of issue keeps appearing. Make a habit of dedicating small, regular cycles to improvement work rather than waiting for a major outage or annual review. That steady cadence helps you validate whether changes actually reduced risk or operational toil.
+Use an operational readiness review before major releases to validate that the team, procedures, and automation are ready to support the workload in production. Build the ORR around a checklist that covers architectural choices, operational processes, event handling, and release quality, and keep refining it from post-incident learnings. Include practical items like runbooks, recovery objectives, monitoring coverage, tagging consistency, and who is on point for support. Treat the review as a self-service certification step so teams can prove they can safely operate the system before customers feel the impact. If a deployment or process change fails the review, fix the gap before you ship rather than assuming you can handle it later.
 
-**Why it matters:** Continuous improvement works best when it is built into everyday operations, not treated as a side project. A closed loop helps teams learn from real events, prioritize the right fixes, and prevent repeat incidents.
+**Why it matters:** ORRs help surface operational risk early, when fixes are cheaper and less disruptive. They also create a feedback loop that turns incidents into stronger release and support practices, which improves reliability over time.
 
 <!-- TIP_OF_THE_DAY_END -->
 
