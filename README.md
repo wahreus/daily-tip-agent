@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Wednesday, December 23, 2026]
+## Tip of the day [Thursday, December 24, 2026]
 
-### Make ORRs a repeatable gate, not a one-time checklist
+### Make security ownership part of every team’s operating model
 
-Use an operational readiness review before major releases to validate that the team, procedures, and automation are ready to support the workload in production. Build the ORR around a checklist that covers architectural choices, operational processes, event handling, and release quality, and keep refining it from post-incident learnings. Include practical items like runbooks, recovery objectives, monitoring coverage, tagging consistency, and who is on point for support. Treat the review as a self-service certification step so teams can prove they can safely operate the system before customers feel the impact. If a deployment or process change fails the review, fix the gap before you ship rather than assuming you can handle it later.
+Assign clear security decision-making responsibilities to the teams that build and run each workload, instead of routing every security choice through a central team. Give builder teams the training, guardrails, and escalation paths they need to make good security decisions early in design and development. Keep a security team involved for review and validation, but treat them as enablers rather than the sole owners of security outcomes. Make ownership explicit for applications, platforms, infrastructure, and security processes so there is no ambiguity about who acts when a risk appears. If needed, embed security expertise into product teams or create a lightweight operating mechanism that helps teams request exceptions and changes quickly. This approach works best when ownership is recorded and reviewed regularly, not left as an informal expectation.
 
-**Why it matters:** ORRs help surface operational risk early, when fixes are cheaper and less disruptive. They also create a feedback loop that turns incidents into stronger release and support practices, which improves reliability over time.
+**Why it matters:** Clear ownership leads to faster, higher-quality security decisions and reduces the chance that risks are discovered too late. It also strengthens accountability across teams, which improves both security posture and operational performance.
 
 <!-- TIP_OF_THE_DAY_END -->
 
