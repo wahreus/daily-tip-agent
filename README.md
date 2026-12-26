@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Friday, December 25, 2026]
+## Tip of the day [Sat, December 26, 2026]
 
-### Automate and validate every change before production
+### Benchmark the change, not just the system
 
-Treat change management as a controlled release process, not a manual handoff. Use a CI/CD pipeline to automate deployments, tests, and anomaly detection so you can catch issues before they reach customers. Keep production rollouts safe with techniques like canary, blue/green, traffic splitting, or feature flags, which limit blast radius if something goes wrong. Test changes in pre-production using the same steps, controls, and configuration you use in production so your validation is realistic. Make rollback part of the release design and verify that monitoring can tell you whether a rollback is needed or has already happened.
+Use benchmarking to quickly validate whether a component or service change is worth pursuing before you invest in broader load testing. Define a clear baseline, the test scenarios, and the metrics that matter to users, such as latency, throughput, and CPU utilization. Keep the benchmark workload synthetic and tailored to your application’s characteristics rather than relying on generic industry results. Run benchmarks early in the delivery pipeline so you can catch performance deviations faster and tie results back to each build. For bigger or riskier changes, pair the benchmark with load testing to see how the workload behaves under realistic production-like pressure. Track metrics over time so you can spot regressions and make architectural decisions with evidence.
 
-**Why it matters:** Automated, validated changes reduce human error and help you detect problems earlier in the release process. Safe rollout patterns and rollback readiness keep incidents smaller and make recovery faster when a defect slips through.
+**Why it matters:** Benchmarking gives you fast feedback on performance impact, which helps you avoid costly changes that do not improve the workload. When used alongside load testing, it helps you distinguish isolated component behavior from real-world production behavior.
 
 <!-- TIP_OF_THE_DAY_END -->
 
