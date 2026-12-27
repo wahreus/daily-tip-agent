@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Sat, December 26, 2026]
+## Tip of the day [Sunday, December 27, 2026]
 
-### Benchmark the change, not just the system
+### Put protection at the edge, not just at the origin
 
-Use benchmarking to quickly validate whether a component or service change is worth pursuing before you invest in broader load testing. Define a clear baseline, the test scenarios, and the metrics that matter to users, such as latency, throughput, and CPU utilization. Keep the benchmark workload synthetic and tailored to your application’s characteristics rather than relying on generic industry results. Run benchmarks early in the delivery pipeline so you can catch performance deviations faster and tie results back to each build. For bigger or riskier changes, pair the benchmark with load testing to see how the workload behaves under realistic production-like pressure. Track metrics over time so you can spot regressions and make architectural decisions with evidence.
+Use CloudFront or Global Accelerator as the first layer of defense for internet-facing workloads, then add AWS WAF for application-layer filtering and AWS Shield for DDoS protection. CloudFront can absorb and cache a large share of requests at edge locations, which reduces pressure on your origin and improves availability. If your application serves dynamic traffic, consider CloudFront Origin Shield to create an extra shield between edge locations and the origin. For high-risk or high-traffic services, enable Shield Advanced to get stronger protection against larger or more complex attacks. Keep your security posture layered so that inspection, allow/deny decisions, and throttling happen before traffic reaches sensitive resources.
 
-**Why it matters:** Benchmarking gives you fast feedback on performance impact, which helps you avoid costly changes that do not improve the workload. When used alongside load testing, it helps you distinguish isolated component behavior from real-world production behavior.
+**Why it matters:** Edge protection reduces the volume of malicious and unnecessary traffic that ever reaches your workload, which improves resilience and can lower operating load. It also gives you more time and control to detect, absorb, and respond to attacks before they impact application availability.
 
 <!-- TIP_OF_THE_DAY_END -->
 
