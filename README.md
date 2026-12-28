@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Sunday, December 27, 2026]
+## Tip of the day [Monday, December 28, 2026]
 
-### Put protection at the edge, not just at the origin
+### Prefer short-lived credentials for every workload path
 
-Use CloudFront or Global Accelerator as the first layer of defense for internet-facing workloads, then add AWS WAF for application-layer filtering and AWS Shield for DDoS protection. CloudFront can absorb and cache a large share of requests at edge locations, which reduces pressure on your origin and improves availability. If your application serves dynamic traffic, consider CloudFront Origin Shield to create an extra shield between edge locations and the origin. For high-risk or high-traffic services, enable Shield Advanced to get stronger protection against larger or more complex attacks. Keep your security posture layered so that inspection, allow/deny decisions, and throttling happen before traffic reaches sensitive resources.
+Use temporary credentials for both human and machine identities wherever possible, and reserve long-term credentials only for the rare cases where they are truly unavoidable. In practice, that means federating users into AWS or assuming IAM roles instead of embedding access keys in apps, scripts, or CI/CD variables. If a workload still depends on a long-term secret, treat that as a refactoring target and replace it with role-based access or another temporary credential flow. For systems that must keep a long-term credential, isolate it behind a narrowly scoped role, limit where it can be used, and monitor for misuse. The safest credential is one you do not store, manage, or distribute in the first place.
 
-**Why it matters:** Edge protection reduces the volume of malicious and unnecessary traffic that ever reaches your workload, which improves resilience and can lower operating load. It also gives you more time and control to detect, absorb, and respond to attacks before they impact application availability.
+**Why it matters:** Temporary credentials sharply reduce the blast radius of leakage, sharing, or theft because they expire automatically. They also make it easier to audit access and remove hidden dependencies on static secrets that tend to spread across code, configs, and operators.
 
 <!-- TIP_OF_THE_DAY_END -->
 
