@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Monday, December 28, 2026]
+## Tip of the day [Tue, December 29, 2026]
 
-### Prefer short-lived credentials for every workload path
+### Monitor the whole path, not just the host
 
-Use temporary credentials for both human and machine identities wherever possible, and reserve long-term credentials only for the rare cases where they are truly unavoidable. In practice, that means federating users into AWS or assuming IAM roles instead of embedding access keys in apps, scripts, or CI/CD variables. If a workload still depends on a long-term secret, treat that as a refactoring target and replace it with role-based access or another temporary credential flow. For systems that must keep a long-term credential, isolate it behind a narrowly scoped role, limit where it can be used, and monitor for misuse. The safest credential is one you do not store, manage, or distribute in the first place.
+Use a layered monitoring approach that covers every component of the workload, not only the underlying infrastructure. Track key metrics, logs, and distributed traces so you can spot failures, performance drops, and root causes quickly. Add alarms for thresholds and significant events, and wire them to notifications and automated remediation where appropriate. Include synthetic checks for critical endpoints so you can verify customer-facing health independently of internal service status. Review your monitoring scope regularly to make sure new services, dependencies, and failure modes are still covered.
 
-**Why it matters:** Temporary credentials sharply reduce the blast radius of leakage, sharing, or theft because they expire automatically. They also make it easier to audit access and remove hidden dependencies on static secrets that tend to spread across code, configs, and operators.
+**Why it matters:** Workload health issues often show up first in application behavior, not in CPU or memory alone. Broad, end-to-end monitoring shortens detection time, improves troubleshooting, and helps you recover before users feel the impact.
 
 <!-- TIP_OF_THE_DAY_END -->
 
