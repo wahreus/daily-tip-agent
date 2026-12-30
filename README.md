@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Tue, December 29, 2026]
+## Tip of the day [Wednesday, December 30, 2026]
 
-### Monitor the whole path, not just the host
+### Test at production scale, not a toy scale
 
-Use a layered monitoring approach that covers every component of the workload, not only the underlying infrastructure. Track key metrics, logs, and distributed traces so you can spot failures, performance drops, and root causes quickly. Add alarms for thresholds and significant events, and wire them to notifications and automated remediation where appropriate. Include synthetic checks for critical endpoints so you can verify customer-facing health independently of internal service status. Review your monitoring scope regularly to make sure new services, dependencies, and failure modes are still covered.
+Design load tests to mirror your production environment as closely as possible, including infrastructure, configuration, and realistic request patterns. Use synthetic or sanitized production data, and make sure the test covers the full workload rather than just a few isolated components. Define clear performance targets up front, such as latency, throughput, and scalability thresholds, so you know exactly what “good” looks like. Run scenarios that include average load, spikes, and sustained high traffic, and automate them in your delivery pipeline to catch regressions early. If you need to save cost, provision the test environment only for the duration of the test and tear it down afterward.
 
-**Why it matters:** Workload health issues often show up first in application behavior, not in CPU or memory alone. Broad, end-to-end monitoring shortens detection time, improves troubleshooting, and helps you recover before users feel the impact.
+**Why it matters:** Realistic load tests reveal where your system will actually fail or slow down as demand grows. That lets you fix bottlenecks before customers experience outages or degraded performance, and it gives you a dependable baseline for scaling decisions.
 
 <!-- TIP_OF_THE_DAY_END -->
 
