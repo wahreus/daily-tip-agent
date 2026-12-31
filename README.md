@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Wednesday, December 30, 2026]
+## Tip of the day [Thursday, December 31, 2026]
 
-### Test at production scale, not a toy scale
+### Plan for hub-and-spoke connectivity and future IP growth
 
-Design load tests to mirror your production environment as closely as possible, including infrastructure, configuration, and realistic request patterns. Use synthetic or sanitized production data, and make sure the test covers the full workload rather than just a few isolated components. Define clear performance targets up front, such as latency, throughput, and scalability thresholds, so you know exactly what “good” looks like. Run scenarios that include average load, spikes, and sustained high traffic, and automate them in your delivery pipeline to catch regressions early. If you need to save cost, provision the test environment only for the duration of the test and tear it down afterward.
+When designing network topology, prefer a hub-and-spoke model over a many-to-many mesh so routing stays simpler and easier to operate as your environment grows. If you connect multiple VPCs or on-premises networks, use a central transit hub and only create routes between networks that actually need to communicate. Make sure your VPC CIDR blocks do not overlap, and size them generously enough for future expansion across subnets and Availability Zones. If you expect uncertain growth, choosing larger CIDR ranges up front can reduce the risk of painful re-addressing later. For hub subnets, keep the attachment subnets small and isolated so you preserve address space for workloads. Consider dual-stack IPv6 for private subnets that host many ephemeral instances or containers.
 
-**Why it matters:** Realistic load tests reveal where your system will actually fail or slow down as demand grows. That lets you fix bottlenecks before customers experience outages or degraded performance, and it gives you a dependable baseline for scaling decisions.
+**Why it matters:** A clear topology reduces routing complexity, operational overhead, and the chance of accidental connectivity between unrelated workloads. Planning IP space early also prevents future reconfiguration work that can disrupt production.
 
 <!-- TIP_OF_THE_DAY_END -->
 
