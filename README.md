@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Thursday, December 31, 2026]
+## Tip of the day [Friday, January 1, 2027]
 
-### Plan for hub-and-spoke connectivity and future IP growth
+### Monitor the metrics that actually predict user impact
 
-When designing network topology, prefer a hub-and-spoke model over a many-to-many mesh so routing stays simpler and easier to operate as your environment grows. If you connect multiple VPCs or on-premises networks, use a central transit hub and only create routes between networks that actually need to communicate. Make sure your VPC CIDR blocks do not overlap, and size them generously enough for future expansion across subnets and Availability Zones. If you expect uncertain growth, choosing larger CIDR ranges up front can reduce the risk of painful re-addressing later. For hub subnets, keep the attachment subnets small and isolated so you preserve address space for workloads. Consider dual-stack IPv6 for private subnets that host many ephemeral instances or containers.
+Don’t rely only on default infrastructure signals like CPU or memory; start by identifying the performance metrics that best reflect user experience and workload behavior. For most systems, that means combining compute indicators with service-level measures such as latency, error rate, throughput, and any business KPIs that show whether the workload is meeting its goals. Collect these metrics in one monitoring platform when possible, and keep enough history to spot trends, recurring issues, and sharp changes in behavior. Add custom metrics where the built-in ones do not capture the critical path or the customer-facing outcome. Use alarms on meaningful thresholds so you can react before users feel the impact. Revisit your monitoring set regularly as the application and its failure modes evolve.
 
-**Why it matters:** A clear topology reduces routing complexity, operational overhead, and the chance of accidental connectivity between unrelated workloads. Planning IP space early also prevents future reconfiguration work that can disrupt production.
+**Why it matters:** The right performance metrics help you find bottlenecks earlier and prioritize improvements that matter most to customers. They also make incident detection and root-cause analysis faster by connecting technical signals to actual workload outcomes.
 
 <!-- TIP_OF_THE_DAY_END -->
 
