@@ -6,13 +6,13 @@ The project uses Retrieval-Augmented Generation (RAG) over a committed SQLite ve
 
 <!-- TIP_OF_THE_DAY_START -->
 
-## Tip of the day [Friday, January 1, 2027]
+## Tip of the day [Saturday, January 2, 2027]
 
-### Monitor the metrics that actually predict user impact
+### Design smaller, loosely coupled components
 
-Don’t rely only on default infrastructure signals like CPU or memory; start by identifying the performance metrics that best reflect user experience and workload behavior. For most systems, that means combining compute indicators with service-level measures such as latency, error rate, throughput, and any business KPIs that show whether the workload is meeting its goals. Collect these metrics in one monitoring platform when possible, and keep enough history to spot trends, recurring issues, and sharp changes in behavior. Add custom metrics where the built-in ones do not capture the critical path or the customer-facing outcome. Use alarms on meaningful thresholds so you can react before users feel the impact. Revisit your monitoring set regularly as the application and its failure modes evolve.
+Break your workload into components with clear, versioned interfaces instead of one tightly coupled codebase. Smaller components are easier to test, deploy, and evolve without forcing changes across the whole system. Where a direct response is not required, prefer asynchronous communication so components do not depend on each other’s immediate availability. Keep an eye on the most resource-hungry parts of the application and optimize those first, rather than adding capacity as the default response. Also retire any components that no longer provide value so the design stays lean over time.
 
-**Why it matters:** The right performance metrics help you find bottlenecks earlier and prioritize improvements that matter most to customers. They also make incident detection and root-cause analysis faster by connecting technical signals to actual workload outcomes.
+**Why it matters:** Efficient software design reduces unnecessary dependencies, which lowers the risk that one change or failure will ripple through the whole workload. It also helps you improve performance with less resource consumption, making the system easier to scale and cheaper to run.
 
 <!-- TIP_OF_THE_DAY_END -->
 
